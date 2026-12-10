@@ -1,0 +1,31 @@
+HOW TO ADD YOUR PHOTOS
+======================
+
+The website now has visible photo placeholders on all four pages.
+
+1. Copy your pictures into this images folder.
+2. Rename them to the filenames shown in the placeholder, for example:
+   - didi-01.jpg
+   - didi-02.jpg
+   - didi-03.jpg
+   - didi-letter.jpg
+   - didi-smile.jpg
+   - didi-throwback.jpg
+   - favourite-day.jpg
+   - adventures.jpg
+   - noida.jpg
+   - office-visit.jpg
+   - us-together.jpg
+
+3. To display a photo, replace the placeholder <div class="photo-slot">...</div>
+   in the relevant HTML page with an image element. Example:
+
+   <div class="photo-slot has-photo">
+     <img src="../images/didi-letter.jpg" alt="A favourite memory with Didi">
+     <span class="photo-label">A memory with Didi</span>
+   </div>
+
+IMPORTANT:
+- For index.html, use src="images/didi-01.jpg" (no ../).
+- For pages inside the pages folder, use src="../images/didi-letter.jpg".
+- JPG, PNG, and WEBP images are all fine. Make sure the filename matches exactly.
